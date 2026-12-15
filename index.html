@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EnjoyTheLab — From raw lab data to figures. No code.</title>
     <meta name="description" content="EnjoyTheLab is the no-code analysis platform for wet-lab scientists. CRISPR screens, qPCR, BCA, predictive modeling and more — from raw data to publication-ready figures in minutes.">
-    <meta name="theme-color" content="#0f0c29">
+    <meta name="theme-color" content="#00011f">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://enjoythelab.com/">
@@ -34,71 +34,72 @@
 
     <style>
         :root, [data-bs-theme="dark"] {
-            --bg-primary: #0f0c29;
-            --bg-secondary: #302b63;
+            --bg-primary: #00011f;
+            --bg-secondary: #04145c;
             --bg-card: rgba(255, 255, 255, 0.05);
             --bg-glass-hover: rgba(255, 255, 255, 0.08);
             --bg-glass-strong: rgba(255, 255, 255, 0.1);
             --bg-input-focus: rgba(0, 0, 0, 0.3);
-            --bg-navbar: rgba(15, 12, 41, 0.85);
-            --bg-footer: rgba(5, 4, 15, 0.6);
-            --bg-navbar-collapse: rgba(10, 8, 29, 0.95);
-            --bg-browser: #0d0b21;
-            --bg-radial-glow: #1c154d;
+            --bg-navbar: rgba(0, 1, 31, 0.85);
+            --bg-footer: rgba(0, 0, 10, 0.6);
+            --bg-navbar-collapse: rgba(0, 1, 31, 0.95);
+            --bg-browser: #010339;
+            --bg-radial-glow: #04145c;
             --bg-band: rgba(255, 255, 255, 0.025);
-            --text-primary: #f8fafc;
+            --text-primary: #f5f9ff;
             --text-secondary: rgba(255, 255, 255, 0.75);
             --text-muted: rgba(255, 255, 255, 0.55);
             --border-glass: rgba(255, 255, 255, 0.08);
             --border-glass-strong: rgba(255, 255, 255, 0.1);
             --border-glass-heavy: rgba(255, 255, 255, 0.2);
-            --accent: #8b5cf6;
-            --accent-light: #a78bfa;
-            --accent-glow: rgba(139, 92, 246, 0.4);
-            --accent-bg: rgba(139, 92, 246, 0.1);
-            --accent-border: rgba(139, 92, 246, 0.2);
+            --accent: #2b6cf5;
+            --accent-light: #66d4f5;
+            --accent-glow: rgba(0, 96, 240, 0.4);
+            --accent-bg: rgba(0, 96, 240, 0.1);
+            --accent-border: rgba(0, 96, 240, 0.2);
             --logo-enjoy: #00cccc;
             --logo-thelab: #abefff;
             --success: #10b981;
             --danger: #f87171;
             --shadow-card: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-            --shadow-glow: 0 4px 15px 0 rgba(139, 92, 246, 0.4);
-            --shadow-glow-hover: 0 6px 25px 0 rgba(139, 92, 246, 0.6);
-            --gradient-text: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            --gradient-hero: linear-gradient(120deg, #a78bfa 0%, #667eea 40%, #00cccc 100%);
-            --btn-primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --shadow-glow: 0 4px 15px 0 rgba(0, 96, 240, 0.4);
+            --shadow-glow-hover: 0 6px 25px 0 rgba(0, 96, 240, 0.6);
+            --gradient-text: linear-gradient(135deg, #2b6cf5 0%, #8a5cff 100%);
+            --gradient-hero: linear-gradient(120deg, #66d4f5 0%, #2b6cf5 40%, #00cccc 100%);
+            --btn-primary-gradient: linear-gradient(135deg, #0060f0 0%, #0060f0 100%);
         }
 
         [data-bs-theme="light"] {
-            --bg-primary: #faf8ff;
-            --bg-secondary: #ede8f5;
+            --bg-primary: #f5f9ff;
+            --bg-secondary: #d8edfb;
             --bg-card: rgba(255, 255, 255, 0.75);
-            --bg-glass-hover: rgba(139, 92, 246, 0.05);
-            --bg-glass-strong: rgba(139, 92, 246, 0.04);
+            --bg-glass-hover: rgba(0, 96, 240, 0.04);
+            --bg-glass-strong: rgba(0, 96, 240, 0.04);
             --bg-input-focus: #ffffff;
-            --bg-navbar: rgba(250, 248, 255, 0.88);
-            --bg-footer: rgba(250, 248, 255, 0.9);
-            --bg-navbar-collapse: rgba(250, 248, 255, 0.98);
-            --bg-browser: #f5f0ff;
-            --bg-radial-glow: #e8e0f5;
-            --bg-band: rgba(124, 58, 237, 0.03);
-            --text-primary: #0f172a;
+            --bg-navbar: rgba(245, 249, 255, 0.88);
+            --bg-footer: rgba(245, 249, 255, 0.9);
+            --bg-navbar-collapse: rgba(245, 249, 255, 0.98);
+            --bg-browser: #eaf4fd;
+            --bg-radial-glow: #d8edfb;
+            --bg-band: rgba(0, 80, 216, 0.03);
+            --text-primary: #061445;
             --text-secondary: #334155;
             --text-muted: #64748b;
             --border-glass: rgba(0, 0, 0, 0.08);
             --border-glass-strong: rgba(0, 0, 0, 0.1);
             --border-glass-heavy: rgba(0, 0, 0, 0.15);
-            --accent: #7c3aed;
-            --accent-light: #7c3aed;
-            --accent-glow: rgba(124, 58, 237, 0.35);
-            --accent-bg: rgba(124, 58, 237, 0.08);
-            --accent-border: rgba(124, 58, 237, 0.2);
+            --accent: #0050d8;
+            --accent-light: #0050d8;
+            --accent-glow: rgba(0, 80, 216, 0.35);
+            --accent-bg: rgba(0, 80, 216, 0.08);
+            --accent-border: rgba(0, 80, 216, 0.2);
             --success: #059669;
             --danger: #dc2626;
             --shadow-card: 0 8px 32px 0 rgba(0, 0, 0, 0.08);
-            --shadow-glow: 0 4px 15px 0 rgba(124, 58, 237, 0.25);
-            --shadow-glow-hover: 0 6px 25px 0 rgba(124, 58, 237, 0.35);
-            --gradient-hero: linear-gradient(120deg, #7c3aed 0%, #4f46e5 45%, #0891b2 100%);
+            --shadow-glow: 0 4px 15px 0 rgba(0, 80, 216, 0.25);
+            --shadow-glow-hover: 0 6px 25px 0 rgba(0, 80, 216, 0.35);
+            --gradient-hero: linear-gradient(120deg, #0050d8 0%, #2b6cf5 45%, #0891b2 100%);
+            --btn-primary-gradient: linear-gradient(135deg, #0050d8 0%, #0050d8 100%);
         }
 
         /* ---------- Base ---------- */
@@ -285,7 +286,7 @@
             transition: transform 0.4s ease;
         }
         .browser-mockup:hover { transform: translateY(-4px); }
-        [data-bs-theme="light"] .browser-mockup { box-shadow: 0 30px 70px rgba(0, 0, 0, 0.12), 0 0 40px rgba(124, 58, 237, 0.15); }
+        [data-bs-theme="light"] .browser-mockup { box-shadow: 0 30px 70px rgba(0, 0, 0, 0.12), 0 0 40px rgba(0, 80, 216, 0.15); }
         .browser-header {
             background: var(--bg-glass-strong);
             padding: 12px 20px;
@@ -342,11 +343,11 @@
         }
         .glass-card:hover {
             transform: translateY(-6px);
-            border-color: rgba(139, 92, 246, 0.4) !important;
-            box-shadow: 0 18px 40px rgba(139, 92, 246, 0.12);
+            border-color: rgba(0, 96, 240, 0.4) !important;
+            box-shadow: 0 18px 40px rgba(0, 96, 240, 0.12);
         }
         [data-bs-theme="light"] .glass-card {
-            border-color: rgba(124, 58, 237, 0.14) !important;
+            border-color: rgba(0, 80, 216, 0.14) !important;
             box-shadow: var(--shadow-card);
         }
         .icon-circle {
@@ -379,7 +380,7 @@
         .vs-card { padding: 28px; height: 100%; display: flex; flex-direction: column; }
         .vs-old { border-color: rgba(248, 113, 113, 0.3) !important; }
         .vs-old:hover { border-color: rgba(248, 113, 113, 0.5) !important; box-shadow: 0 18px 40px rgba(248, 113, 113, 0.1); }
-        .vs-new { border-color: rgba(139, 92, 246, 0.35) !important; box-shadow: 0 0 50px rgba(139, 92, 246, 0.12); }
+        .vs-new { border-color: rgba(0, 96, 240, 0.35) !important; box-shadow: 0 0 50px rgba(0, 96, 240, 0.12); }
         .vs-label {
             font-size: 11px; font-weight: 800; letter-spacing: 1px;
             padding: 4px 10px; border-radius: 50px;
@@ -434,9 +435,9 @@
         .module-featured {
             padding: 36px;
             background:
-                radial-gradient(circle at 0% 0%, rgba(139, 92, 246, 0.16), transparent 55%),
+                radial-gradient(circle at 0% 0%, rgba(0, 96, 240, 0.16), transparent 55%),
                 var(--bg-card) !important;
-            border-color: rgba(139, 92, 246, 0.35) !important;
+            border-color: rgba(0, 96, 240, 0.35) !important;
         }
         .module-featured h3 { font-size: 2rem; }
         .pipeline { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 22px 0; }
@@ -510,11 +511,11 @@
             border-radius: 2rem;
             position: relative; overflow: hidden;
             background:
-                radial-gradient(circle at 15% 0%, rgba(102, 126, 234, 0.28), transparent 55%),
+                radial-gradient(circle at 15% 0%, rgba(0, 96, 240, 0.28), transparent 55%),
                 radial-gradient(circle at 85% 100%, rgba(0, 204, 204, 0.18), transparent 55%),
                 var(--bg-card);
             border: 1px solid var(--accent-border);
-            box-shadow: 0 0 80px rgba(139, 92, 246, 0.15);
+            box-shadow: 0 0 80px rgba(0, 96, 240, 0.15);
         }
         .cta-box h2 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 900; letter-spacing: -1.5px; line-height: 1.05; }
 
@@ -669,7 +670,7 @@
                                     </span>
                                 </div>
                             </div>
-                            <video src="demo.mp4" class="screenshot-img" poster="analysis_screenshot.png" autoplay muted loop playsinline preload="metadata"></video>
+                            <video id="demo-video" src="demo_dark.mp4" poster="demo_dark.jpg" data-dark="demo_dark" data-light="demo_light" class="screenshot-img" autoplay muted loop playsinline preload="metadata"></video>
                         </div>
                     </div>
                 </div>
@@ -943,12 +944,12 @@
                         <div class="glass-card adv-card">
                             <div class="adv-icon">
                                 <svg width="40" height="40" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-                                    <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#667eea"/></linearGradient></defs>
+                                    <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5cff"/><stop offset="1" stop-color="#0060f0"/></linearGradient></defs>
                                     <path d="M12 14L32 30M12 30L32 14" stroke="url(#g1)" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
-                                    <circle cx="12" cy="14" r="4.5" fill="#8b5cf6"/><circle cx="32" cy="14" r="3.5" fill="#00cccc"/>
+                                    <circle cx="12" cy="14" r="4.5" fill="#2b6cf5"/><circle cx="32" cy="14" r="3.5" fill="#00cccc"/>
                                     <circle cx="22" cy="22" r="5.5" fill="url(#g1)"/>
-                                    <circle cx="12" cy="30" r="3.5" fill="#00cccc"/><circle cx="32" cy="30" r="4.5" fill="#8b5cf6"/>
-                                    <circle cx="22" cy="22" r="9" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="3 3"/>
+                                    <circle cx="12" cy="30" r="3.5" fill="#00cccc"/><circle cx="32" cy="30" r="4.5" fill="#2b6cf5"/>
+                                    <circle cx="22" cy="22" r="9" stroke="#8a5cff" stroke-width="1.5" stroke-dasharray="3 3"/>
                                 </svg>
                             </div>
                             <h3>Automated processing</h3>
@@ -959,10 +960,10 @@
                         <div class="glass-card adv-card">
                             <div class="adv-icon">
                                 <svg width="40" height="40" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-                                    <defs><linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.05"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0.5"/></linearGradient></defs>
+                                    <defs><linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2b6cf5" stop-opacity="0.05"/><stop offset="1" stop-color="#2b6cf5" stop-opacity="0.5"/></linearGradient></defs>
                                     <path d="M8 34H36M8 10V34" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round"/>
                                     <path d="M8 28C14 28 16 14 23 16C28 17 30 10 36 12V34H8Z" fill="url(#g2)"/>
-                                    <path d="M8 28C14 28 16 14 23 16C28 17 30 10 36 12" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round"/>
+                                    <path d="M8 28C14 28 16 14 23 16C28 17 30 10 36 12" stroke="#2b6cf5" stroke-width="3" stroke-linecap="round"/>
                                     <circle cx="30" cy="10" r="3.5" fill="#00cccc"/><circle cx="30" cy="10" r="7" stroke="#00cccc" stroke-width="1.5" opacity="0.5"/>
                                 </svg>
                             </div>
@@ -974,9 +975,9 @@
                         <div class="glass-card adv-card">
                             <div class="adv-icon">
                                 <svg width="40" height="40" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-                                    <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#00cccc"/></linearGradient></defs>
-                                    <path d="M22 8L34 13V22C34 29.5 28.8 35.8 22 38C15.2 35.8 10 29.5 10 22V13L22 8Z" stroke="url(#g3)" stroke-width="2" fill="rgba(139,92,246,0.08)" stroke-linejoin="round"/>
-                                    <path d="M16 22.5L20 26.5L28 17.5" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5cff"/><stop offset="1" stop-color="#00cccc"/></linearGradient></defs>
+                                    <path d="M22 8L34 13V22C34 29.5 28.8 35.8 22 38C15.2 35.8 10 29.5 10 22V13L22 8Z" stroke="url(#g3)" stroke-width="2" fill="rgba(0, 96, 240,0.08)" stroke-linejoin="round"/>
+                                    <path d="M16 22.5L20 26.5L28 17.5" stroke="#2b6cf5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
                                 </svg>
                             </div>
                             <h3>Built-in quality control</h3>
@@ -1108,7 +1109,15 @@
             var theme = document.documentElement.getAttribute('data-bs-theme');
             if (icon) icon.className = theme === 'dark' ? 'bi bi-sun-fill' : 'bi bi-moon-fill';
             var meta = document.querySelector('meta[name="theme-color"]');
-            if (meta) meta.setAttribute('content', theme === 'dark' ? '#0f0c29' : '#faf8ff');
+            if (meta) meta.setAttribute('content', theme === 'dark' ? '#00011f' : '#f5f9ff');
+            // The demo recording matches the theme.
+            var video = document.getElementById('demo-video');
+            var base = video && video.getAttribute('data-' + theme);
+            if (base && video.getAttribute('src') !== base + '.mp4') {
+                video.setAttribute('poster', base + '.jpg');
+                video.setAttribute('src', base + '.mp4');
+                video.play().catch(function () {});
+            }
         }
         document.getElementById('theme-toggle').addEventListener('click', function () {
             var next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
