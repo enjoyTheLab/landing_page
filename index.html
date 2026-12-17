@@ -410,6 +410,19 @@
         .terminal .t-line.shown, .js .terminal.typing .t-line.shown { opacity: 1; }
         .vs-shot { border-radius: 12px; overflow: hidden; border: 1px solid var(--accent-border); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35); }
         .vs-shot img { width: 100%; display: block; }
+        /* Light mode: the "old way" terminal in a light editor palette (it stayed dark), and
+         * the workspace picture in the page's theme (one picture per theme, the other hidden). */
+        [data-bs-theme="light"] .terminal { background: #f6f8fb; border-color: rgba(0, 80, 216, 0.14); color: #24292f; }
+        [data-bs-theme="light"] .terminal .c { color: #6e7781; }
+        [data-bs-theme="light"] .terminal .p { color: #b35900; }
+        [data-bs-theme="light"] .terminal .s { color: #116329; }
+        [data-bs-theme="light"] .terminal .e { color: #cf222e; }
+        [data-bs-theme="light"] .terminal .w { color: #9a6700; }
+        [data-bs-theme="light"] .terminal .cursor { background: #24292f; }
+        [data-bs-theme="light"] .vs-shot { box-shadow: 0 14px 34px rgba(0, 0, 0, 0.12); }
+        .theme-light-only { display: none !important; }
+        [data-bs-theme="light"] .theme-light-only { display: block !important; }
+        [data-bs-theme="light"] .theme-dark-only { display: none !important; }
         .vs-list { list-style: none; padding: 0; margin: 22px 0 0; display: flex; flex-direction: column; gap: 10px; font-size: 0.95rem; color: var(--text-secondary); }
         .vs-list i { margin-right: 10px; }
         .vs-old .vs-list i { color: var(--danger); }
@@ -752,7 +765,8 @@
                                 <span class="vs-label good">THE ENJOY WAY</span>
                             </div>
                             <div class="vs-shot">
-                                <img src="analysis_screenshot.png" alt="Interactive MAGeCK volcano plot in EnjoyTheLab" loading="lazy">
+                                <img class="theme-dark-only" src="demo_dark.jpg" alt="A MAGeCK volcano plot in the EnjoyTheLab workspace" loading="lazy">
+                                <img class="theme-light-only" src="demo_light.jpg" alt="A MAGeCK volcano plot in the EnjoyTheLab workspace" loading="lazy">
                             </div>
                             <ul class="vs-list">
                                 <li><i class="bi bi-check-circle-fill"></i>Drag-and-drop uploads</li>
